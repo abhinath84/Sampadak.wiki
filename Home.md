@@ -1,7 +1,6 @@
 Welcome to the Sampadak wiki!
 
 A Unicode supporter Text editor.
-
 An `open-source project` which supports all major Operating System - **Windows, Linux, MacOS**.
 Sampadak editor is based on `QT framework`. Currently we support **three color scheme**, those are as follows:
 
