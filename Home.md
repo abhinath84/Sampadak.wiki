@@ -154,7 +154,7 @@ User can report for a bug or any feature enhancement. To report a problem or enh
 
 This will redirect to following link:
 
-[Sampadak issue tracker](https://github.com/abhinath84/Sampadak/issues)
+![Sampadak issue tracker](https://github.com/abhinath84/Sampadak/issues)
 
 Now, click on `New issue` and follow the process.
 
