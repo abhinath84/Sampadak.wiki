@@ -152,9 +152,7 @@ Please download Sampadak setup (Windows) from the ![Releases](https://github.com
 ## Report a Problem
 User can report for a bug or any feature enhancement. To report a problem or enhancement requist, click `Help -> Report a Problem...` nemu.
 
-This will redirect to ![Issues](https://github.com/abhinath84/Sampadak/issues) link.
-
-![wiki](https://github.com/abhinath84/Sampadak/wiki)
+This will redirect to [Issues](https://github.com/abhinath84/Sampadak/issues) link.
 
 Now, click on `New issue` and follow the process.
 
