@@ -126,13 +126,13 @@ Preference dialog has following five sections, those are as follows:
 
 Currently we support **three color scheme**, those are as follows:
 
- - Light Color Scheme
+Light Color Scheme
 ![Light Color Scheme](https://user-images.githubusercontent.com/13361448/47546964-3021e800-d911-11e8-8558-07df34791621.png)
 
- - Dark Color Scheme
+Dark Color Scheme
 ![Dark Color Scheme](https://user-images.githubusercontent.com/13361448/47546638-d5d45780-d90f-11e8-8323-610475becf60.png)
 
- - Blue Color Scheme
+Blue Color Scheme
 ![Blue Color Scheme](https://user-images.githubusercontent.com/13361448/47546656-e4227380-d90f-11e8-9b2a-fc830bda8ab2.png)
 
 * Document :
