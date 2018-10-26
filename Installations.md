@@ -1,0 +1,1 @@
+Please download Sampadak setup (Windows) from the ![Releases](https://github.com/abhinath84/Sampadak/releases) page.
