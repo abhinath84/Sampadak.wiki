@@ -5,9 +5,9 @@ A Unicode supporter Text editor.
 An `open-source project` which supports all major Operating System - **Windows, Linux, MacOS**.
 Sampadak editor is based on `QT framework`. Currently we support **three color scheme**, those are as follows:
 
-![Light Color Scheme](https://user-images.githubusercontent.com/13361448/46593423-7f7eb080-cae9-11e8-8a21-0443bdfa6544.png)
-![Dark Color Scheme](https://user-images.githubusercontent.com/13361448/46593429-8b6a7280-cae9-11e8-9b85-3e50135e4ce0.png)
-![Blue Color Scheme](https://user-images.githubusercontent.com/13361448/46593433-958c7100-cae9-11e8-855e-23a2ba7fbf97.png)
+![Light Color Scheme](https://user-images.githubusercontent.com/13361448/47546964-3021e800-d911-11e8-8558-07df34791621.png)
+![Dark Color Scheme](https://user-images.githubusercontent.com/13361448/47546638-d5d45780-d90f-11e8-8323-610475becf60.png)
+![Blue Color Scheme](https://user-images.githubusercontent.com/13361448/47546656-e4227380-d90f-11e8-9b2a-fc830bda8ab2.png)
 
 ## Features
 Sampadak supports most of the common text editor features. Below is the list of it's **higlighting** features:
@@ -43,7 +43,7 @@ We provide three viewer - **Document list**, **Filesystem**, **Project** on **Le
 
 Store all the document names those are opened on Sampadak. User can change **current editor** tab by clicking on the desired document name from the list.
 
-![documents_pane](https://user-images.githubusercontent.com/13361448/46593064-0598f800-cae6-11e8-9e8a-e6718eb45e4f.png)
+![documents_pane](https://user-images.githubusercontent.com/13361448/47546904-eafdb600-d910-11e8-95b2-4a1588130305.png)
 
 - **Filesystem Viewer**
 
@@ -51,7 +51,7 @@ Filesystem viewer is a replica of `System File/Folder hierarchy` which help user
 
 User can add **Project Folder** (which described below) from Filesystem Viewer using RMB menu on the selected folder.
 
-![filesystem_pane](https://user-images.githubusercontent.com/13361448/46593069-1cd7e580-cae6-11e8-86c5-ede36302f273.png)
+![filesystem_pane](https://user-images.githubusercontent.com/13361448/47546710-17fd9900-d910-11e8-9565-43e81cf1ba48.png)
 
 - **Project Viewer**
 
@@ -62,7 +62,7 @@ User can add projeoct folder using any of the following option:
 - `Click on Project Folder (3rd item) on Toolbar`.
 - `On Filesystem Viewer, select folder (which you want to add as Project). Then do RMB and click 'Add Project Folder' option`.
 
-![projects_pane](https://user-images.githubusercontent.com/13361448/46593074-35e09680-cae6-11e8-9623-88ab3192226e.png)
+![projects_pane](https://user-images.githubusercontent.com/13361448/47546727-277ce200-d910-11e8-869d-b1cc0d7ca825.png)
 
 ### 3. Remember last session
 One of the key feature of Sampadak is to remember last session. When user close the app, it remember opened files & projects.
@@ -83,7 +83,7 @@ Sampadak will open following red marked dialog.
 
 > If you want to return editor, then select line number textbox and hit <kbd>Enter</kbd>.
 
-![gotoline](https://user-images.githubusercontent.com/13361448/46593088-66283500-cae6-11e8-9121-4168a19a803c.png)
+![gotoline](https://user-images.githubusercontent.com/13361448/47546750-44b1b080-d910-11e8-8f31-c61935f4a711.png)
 
 ### 5. Syntax Highlighter
 Syntax highlighting is an essential component for every user who is dealing with code. Sampadak also provide this feature to speed up the work of those people.
@@ -94,7 +94,7 @@ Currently, we support **Syntax highlighting** for following file type:
 
 In future we will add sytan highlighting support for more file type.
 
-![syntax](https://user-images.githubusercontent.com/13361448/46593095-8526c700-cae6-11e8-8aa6-91f3030a5a84.png)
+![syntax](https://user-images.githubusercontent.com/13361448/47546813-7cb8f380-d910-11e8-97ca-685d1d55ebe3.png)
 
 ### 6. Find/Replace
 We made searching simple & robust. We integarted Find/Replace dialog at the bottom of the editor, so that user can freely access editor while doing search.
@@ -111,12 +111,12 @@ To do find next, user can do any of following:
 
 For replace, we support two options: Replace Next & Replace All.
 
-![find-replace](https://user-images.githubusercontent.com/13361448/46593184-7a206680-cae7-11e8-9388-31ce79fb315a.png)
+![find-replace](https://user-images.githubusercontent.com/13361448/47546837-935f4a80-d910-11e8-93b9-2a2b6f0b4c52.png)
 
 ### 7. Highlight Similar words
 Another cool feature of Sampadak is **highligting similar words**. When user `double click` on any word, Sampadak will highlight all the similar words on that document. This will help user to do quick search for any key word or any function or other valuable information. Sampadak highlight exactly similar words. 
 
-![similar words](https://user-images.githubusercontent.com/13361448/46593205-9d4b1600-cae7-11e8-86a4-66b773a1a6f6.png)
+![similar words](https://user-images.githubusercontent.com/13361448/47546847-a70ab100-d910-11e8-91b5-071b474de89f.png)
 
 ### 8. Preferences
 Preference dialog having all the settings related to Sampadak. We made preference options live, when user do any changes in any option in preference dialog its execute immediately. To open Preference dialog, click `Settings -> Preferences`.
