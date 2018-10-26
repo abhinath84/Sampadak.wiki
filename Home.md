@@ -29,10 +29,10 @@ To know more about features, check on [Features](https://github.com/abhinath84/S
 
 ## Installation
 
-Please download Sampadak setup (Windows) from the ![Releases](https://github.com/abhinath84/Sampadak/releases) page.
+Please download Sampadak setup (Windows) from the [Releases](https://github.com/abhinath84/Sampadak/releases) page.
 
 ## Report a Problem
-User can report for a bug or any feature enhancement. To report a problem or enhancement requist, click `Help -> Report a Problem...` nemu.
+User can report for a bug or any feature enhancement. To report a problem or enhancement request, click `Help -> Report a Problem...` nemu.
 
 This will redirect to [Issues](https://github.com/abhinath84/Sampadak/issues) link.
 
